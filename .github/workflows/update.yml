@@ -1,5 +1,5 @@
 name: Update
-# Takes the formula that each Colchis release carries.
+# Takes the formula that each release carries.
 on:
   workflow_dispatch:
   schedule:
@@ -11,9 +11,11 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - run: curl -fsSL -o Formula/colchis.rb https://github.com/draconitic-labs/colchis/releases/latest/download/colchis.rb
       - run: |
-          git diff --quiet && exit 0
-          version=$(sed -n 's/^  version "\(.*\)"/\1/p' Formula/colchis.rb)
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -am "colchis $version"
-          git push
+          for name in colchis consilium; do
+            curl -fsSL -o "Formula/$name.rb" "https://github.com/draconitic-labs/$name/releases/latest/download/$name.rb"
+            git diff --quiet && continue
+            version=$(sed -n 's/^  version "\(.*\)"/\1/p' "Formula/$name.rb")
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -am "$name $version"
+            git push
+          done
