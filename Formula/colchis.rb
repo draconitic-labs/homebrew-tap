@@ -1,27 +1,27 @@
 class Colchis < Formula
   desc "Read web pages and PDFs, search named sites, query 44 public data sources"
   homepage "https://draconitic.com/colchis"
-  version "0.3.2"
+  version "0.3.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/draconitic-labs/colchis/releases/download/v0.3.2/colchis-macos-arm64.tar.gz"
-      sha256 "57eab6c1509f82bb7441ddd759fd27f821b797e29f22ffed9a4f83624660eb37"
+      url "https://github.com/draconitic-labs/colchis/releases/download/v0.3.3/colchis-macos-arm64.tar.gz"
+      sha256 "259384412e8ae6edb78125c2ae734e662ae73cfb8e1c2569298f8e084f49fb9f"
     end
     on_intel do
-      url "https://github.com/draconitic-labs/colchis/releases/download/v0.3.2/colchis-macos-x86_64.tar.gz"
-      sha256 "b1e8f79cb62e2d3f9cf8d3183f8f62d8b5b1de783406fdab895b0769433a5f68"
+      url "https://github.com/draconitic-labs/colchis/releases/download/v0.3.3/colchis-macos-x86_64.tar.gz"
+      sha256 "be668993811a0db91aa1ff8982192abe4c2386b162aa229e3a3a9481ebf1c5d7"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/draconitic-labs/colchis/releases/download/v0.3.2/colchis-linux-arm64.tar.gz"
-      sha256 "c501b530c5b9dd7933faf321bfb602658cb5e1ac0030ac3a7bfbb6b361f4adb2"
+      url "https://github.com/draconitic-labs/colchis/releases/download/v0.3.3/colchis-linux-arm64.tar.gz"
+      sha256 "871c03938c74e26f3b6660465a4a38605d751cfd0f54cbdd4c218a048a124341"
     end
     on_intel do
-      url "https://github.com/draconitic-labs/colchis/releases/download/v0.3.2/colchis-linux-x86_64.tar.gz"
-      sha256 "abf26602020f59801cd001eabbb0d62d39cf0210a43fd9c5f286e2e53632148d"
+      url "https://github.com/draconitic-labs/colchis/releases/download/v0.3.3/colchis-linux-x86_64.tar.gz"
+      sha256 "bdeb3fe45d0ddfdab77c24f3eeb7aa7d06cef53205f8b14ff5636a77557dc13b"
     end
   end
 
